@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lume プライバシーポリシー</title>
+  <!-- lume（美容室向けの売上・在庫管理アプリ）の Google 連携についての説明。Google の OAuth 同意画面の
+       「プライバシーポリシーのリンク」に登録するページ。配色は閲覧ビューア（クリーム＋セージ）に合わせる。
+       Flutter の web ビルドに頼らず tools/deploy_viewer.py が直接配信先へ写す（2026-12-01）。 -->
+  <style>
+    :root {
+      --bg: #f6f4ee; --surface: #fcfbf7; --ink: #3a3833; --dim: #8a887f;
+      --line: #e5e1d8; --primary: #51604f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", "Meiryo", sans-serif;
+      font-size: 15px; line-height: 1.8; word-break: auto-phrase;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+    header { margin-bottom: 28px; }
+    .app { font-size: 13px; color: var(--dim); letter-spacing: .04em; }
+    h1 { margin: 2px 0 0; font-size: 26px; line-height: 1.4; color: var(--primary); text-wrap: balance; }
+    section {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+      padding: 18px 22px; margin-bottom: 12px;
+    }
+    h2 { margin: 0 0 6px; font-size: 18px; line-height: 1.5; color: var(--primary); }
+    p, ul { margin: 0; }
+    ul { padding-left: 1.2em; margin-bottom: 6px; }
+    li + li { margin-top: 2px; }
+    a { color: var(--primary); }
+    .date { margin-top: 20px; font-size: 13px; color: var(--dim); font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="app">lume</div>
+    <h1>プライバシーポリシー</h1>
+  </header>
+
+  <section>
+    <h2>lume について</h2>
+    <p>lume は、美容室の売上・在庫・顧客を管理するパソコン用のアプリです。記録はすべて、お店のパソコンの中に保存されます。</p>
+  </section>
+
+  <section>
+    <h2>Google のデータの使い方</h2>
+    <p>Google との連携は、お店が使うと決めた機能だけで、お店ご自身の Google アカウントに接続して行います。</p>
+    <ul>
+      <li><strong>予約メール取込（Gmail）</strong>：予約サイトから届く予約の通知メールを探して読み、予約として取り込みます。権限は読み取りだけで、メールを送ったり消したりはしません。</li>
+      <li><strong>他端末閲覧・クラウド控え（Google ドライブ）</strong>：権限は「lume が作ったファイルだけを読み書きする」ものです。ドライブにある他のファイルを読んだり変えたりすることはありません。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>ドライブへ置くもの</h2>
+    <ul>
+      <li>閲覧用のファイル：売上・在庫など、お店が閲覧すると選んだ内容（予約・顧客を選んだ場合はお客様のお名前などを含みます）</li>
+      <li>控えのファイル：パソコンの故障に備えた、記録の丸ごとの控え（お店が設定した場合のみ）</li>
+    </ul>
+    <p>どちらもお店が決めたパスフレーズで暗号化してから、お店ご自身のドライブへ置きます。閲覧用のファイルはこのサイトから読めるよう「リンクを知っている人が閲覧可」にしますが、パスフレーズが無ければ中身は読めません。</p>
+  </section>
+
+  <section>
+    <h2>第三者への提供</h2>
+    <p>lume は、受け取った情報を開発者や他のサーバーへ送らず、第三者にも渡しません。広告や利用状況の解析も行いません。Google API から受け取った情報の扱いは、限定使用の要件を含む<a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API サービスのユーザーデータに関するポリシー</a>に従います。</p>
+  </section>
+
+  <section>
+    <h2>接続情報の保管と取り消し</h2>
+    <p>Google への接続情報は、パソコンの保護された保存場所（Windows の保護機能）に置きます。lume の設定の「解除」で消せるほか、<a href="https://myaccount.google.com/permissions" rel="noopener">Google アカウントの「サードパーティのアクセス」</a>からいつでも取り消せます。</p>
+  </section>
+
+  <section>
+    <h2>閲覧ページ</h2>
+    <p>このサイト（lume.tas9.net）は、ドライブの暗号化ファイルを読み込み、その端末の中で復号して表示するだけのページです。ファイルの場所（と、個人情報を含まない時はパスフレーズ）はその端末のブラウザに保存され、外へは送りません。</p>
+  </section>
+
+  <section>
+    <h2>お問い合わせ</h2>
+    <p>Google の許可画面に表示されるサポートメール（このアプリを設定したお店）へお問い合わせください。</p>
+  </section>
+
+  <p class="date">制定 2026-12-01</p>
+</main>
+</body>
+</html>
